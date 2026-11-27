@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crystal Guardians V3</title>
+<style>
+body{
+margin:0;
+min-height:100vh;
+font-family:Arial,sans-serif;
+color:white;
+text-align:center;
+overflow:auto;
+background:
+radial-gradient(circle at top,#00eaff55,transparent 30%),
+radial-gradient(circle at bottom,#8a2be255,transparent 35%),
+linear-gradient(180deg,#050b24,#26003f);
+}
+.stars span{
+position:absolute;
+font-size:20px;
+animation:float 5s infinite alternate;
+}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-40px)}}
+.logo{font-size:90px;animation:glow 2s infinite alternate}
+@keyframes glow{from{filter:drop-shadow(0 0 15px cyan)}to{filter:drop-shadow(0 0 50px purple)}}
+h1{font-size:60px;color:#7eeaff;text-shadow:0 0 25px cyan}
+.subtitle{font-size:28px;color:gold}
+button{
+padding:18px 45px;
+margin:10px;
+font-size:22px;
+border:0;
+border-radius:18px;
+background:linear-gradient(45deg,#145cff,#00d9ff);
+color:white;
+cursor:pointer;
+box-shadow:0 0 25px cyan;
+}
+button:hover{transform:scale(1.08)}
+.card{
+width:70%;
+margin:25px auto;
+padding:20px;
+background:#0006;
+border-radius:25px;
+}
+</style>
+</head>
+<body>
+<div class="stars"><span style="left:10%">✦</span><span style="left:80%">✦</span><span style="left:50%">✦</span></div>
+<div class="logo">💎</div>
+<h1>CRYSTAL GUARDIANS</h1>
+<div class="subtitle">מסע להחזיר את האור לעולם</div>
+
+<div style="font-size:130px">🛡️</div>
+
+<button onclick="start()">🎮 התחל משחק</button>
+<button>💾 שמירות</button>
+<button>⚙️ הגדרות</button>
+
+<div class="card">
+<h2>🌍 העולם</h2>
+<p>גבישים קסומים, אזורים מסתוריים ובוסים חזקים מחכים לך.</p>
+</div>
+
+<script>
+function start(){
+alert("ברוכים הבאים ל-Crystal Guardians 💎");
+}
+</script>
+</body>
+</html>
